@@ -1,8 +1,6 @@
-# Hi, I'm Zaid 👋
+<img src="./banner.svg" alt="Zaid Shawakfeh, AI & Automation Engineer and Machine Learning Engineer, based in Jordan & Germany" width="100%">
 
-### AI & Automation Engineer · Machine Learning Engineer
-
-📍 Based in Jordan & Germany
+### Hi, I'm Zaid 👋
 
 I'm a Computer Engineering graduate (GJU) who builds AI systems that run in the real world, not just in notebooks. I work across the full path from data to production: training models, wrapping them in tested APIs, packaging them with Docker and shipping them through CI/CD. I also automate repetitive work. One of my tools cut a manual workflow from ~20 minutes to ~10 seconds.
 
