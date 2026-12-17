@@ -10,13 +10,14 @@ My data-science experience at **Robert Bosch GmbH** (defect detection and predic
 
 ## ⭐ Featured project: Defect Inspector
 
-**Automated visual inspection for cast metal parts.** Upload a photo and the model gives a Pass or Reject verdict in about a second.
+**Automated visual inspection for cast metal parts.** Upload a photo and the model gives a Pass or Reject verdict in seconds.
 
 - Frozen **ResNet-18** (PyTorch) features + logistic regression, trained on 1,300 product photos with a leakage-safe stratified split
-- Decision threshold tuned for safety: **caught 100% of defective parts** on the held-out test set (78/78), 94.4% accuracy
+- Decision threshold tuned for safety: **caught 100% of defective parts** on the held-out test set (117/117), 94.4% accuracy
 - **FastAPI** service with a custom web interface, **29 pytest tests**, **Docker** image, **GitHub Actions** CI
+- **Live on the web**, deployed from the GitHub repo
 
-🔗 [Repository](https://github.com/SHAWAKFEH/defect-inspector)
+🚀 **[Live demo](https://defect-inspector.onrender.com)** · 🔗 [Repository](https://github.com/SHAWAKFEH/defect-inspector)
 
 `PyTorch` `scikit-learn` `FastAPI` `Docker` `GitHub Actions` `pytest`
 
@@ -25,7 +26,7 @@ My data-science experience at **Robert Bosch GmbH** (defect detection and predic
 ## 🧰 Tech stack
 
 **AI & ML:** Python · PyTorch · torchvision · scikit-learn · Pandas · NumPy · TF-IDF · Apache Spark · Databricks  
-**MLOps & deployment:** FastAPI · Docker · GitHub Actions (CI/CD) · pytest · Linux · Git  
+**MLOps & deployment:** FastAPI · Docker · GitHub Actions (CI/CD) · pytest · Render · Linux · Git  
 **Automation & backend:** Python automation · Flask · REST APIs · Node.js · SQL  
 **Frontend:** React · TypeScript · HTML/CSS/JavaScript
 
