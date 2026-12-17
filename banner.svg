@@ -3,7 +3,7 @@
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#1E2A38" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow" cx="78%" cy="50%" r="45%">
+    <radialGradient id="glow" cx="80%" cy="50%" r="45%">
       <stop offset="0" stop-color="#F2A93B" stop-opacity="0.16"/>
       <stop offset="1" stop-color="#F2A93B" stop-opacity="0"/>
     </radialGradient>
@@ -19,25 +19,106 @@
     <text x="66" y="256" font-size="16" font-weight="400" fill="#6F7E91">Python · PyTorch · FastAPI · Docker · CI/CD · Automation</text>
   </g>
 
-  <!-- viewfinder: the inspection station motif -->
-  <g fill="none" stroke="#F2A93B" stroke-width="4" stroke-linecap="square">
-    <path d="M840 70v-26h26"/><path d="M1110 70v-26h-26"/>
-    <path d="M840 230v26h26"/><path d="M1110 230v26h-26"/>
+  <!-- neural network -->
+  <g stroke="#2E3D50" stroke-width="1.2">
+    <line x1="800" y1="110" x2="882.5" y2="70" stroke-opacity="0.35"/>
+    <line x1="800" y1="110" x2="882.5" y2="110" stroke-opacity="0.8"/>
+    <line x1="800" y1="110" x2="882.5" y2="190" stroke-opacity="0.8"/>
+    <line x1="800" y1="110" x2="882.5" y2="230" stroke-opacity="0.55"/>
+    <line x1="800" y1="150" x2="882.5" y2="70" stroke-opacity="0.55"/>
+    <line x1="800" y1="150" x2="882.5" y2="110" stroke-opacity="0.35"/>
+    <line x1="800" y1="150" x2="882.5" y2="150" stroke-opacity="0.8"/>
+    <line x1="800" y1="150" x2="882.5" y2="190" stroke-opacity="0.55"/>
+    <line x1="800" y1="150" x2="882.5" y2="230" stroke-opacity="0.35"/>
+    <line x1="800" y1="190" x2="882.5" y2="70" stroke-opacity="0.35"/>
+    <line x1="800" y1="190" x2="882.5" y2="110" stroke-opacity="0.8"/>
+    <line x1="800" y1="190" x2="882.5" y2="150" stroke-opacity="0.55"/>
+    <line x1="800" y1="190" x2="882.5" y2="190" stroke-opacity="0.35"/>
+    <line x1="800" y1="190" x2="882.5" y2="230" stroke-opacity="0.8"/>
+    <line x1="882.5" y1="70" x2="965" y2="70" stroke-opacity="0.8"/>
+    <line x1="882.5" y1="70" x2="965" y2="110" stroke-opacity="0.55"/>
+    <line x1="882.5" y1="70" x2="965" y2="150" stroke-opacity="0.35"/>
+    <line x1="882.5" y1="70" x2="965" y2="190" stroke-opacity="0.8"/>
+    <line x1="882.5" y1="70" x2="965" y2="230" stroke-opacity="0.55"/>
+    <line x1="882.5" y1="110" x2="965" y2="70" stroke-opacity="0.55"/>
+    <line x1="882.5" y1="110" x2="965" y2="110" stroke-opacity="0.35"/>
+    <line x1="882.5" y1="110" x2="965" y2="150" stroke-opacity="0.8"/>
+    <line x1="882.5" y1="110" x2="965" y2="190" stroke-opacity="0.55"/>
+    <line x1="882.5" y1="110" x2="965" y2="230" stroke-opacity="0.35"/>
+    <line x1="882.5" y1="150" x2="965" y2="70" stroke-opacity="0.35"/>
+    <line x1="882.5" y1="150" x2="965" y2="150" stroke-opacity="0.35"/>
+    <line x1="882.5" y1="150" x2="965" y2="190" stroke-opacity="0.8"/>
+    <line x1="882.5" y1="150" x2="965" y2="230" stroke-opacity="0.55"/>
+    <line x1="882.5" y1="190" x2="965" y2="70" stroke-opacity="0.55"/>
+    <line x1="882.5" y1="190" x2="965" y2="110" stroke-opacity="0.35"/>
+    <line x1="882.5" y1="190" x2="965" y2="150" stroke-opacity="0.8"/>
+    <line x1="882.5" y1="190" x2="965" y2="190" stroke-opacity="0.55"/>
+    <line x1="882.5" y1="190" x2="965" y2="230" stroke-opacity="0.35"/>
+    <line x1="882.5" y1="230" x2="965" y2="70" stroke-opacity="0.35"/>
+    <line x1="882.5" y1="230" x2="965" y2="110" stroke-opacity="0.8"/>
+    <line x1="882.5" y1="230" x2="965" y2="150" stroke-opacity="0.55"/>
+    <line x1="882.5" y1="230" x2="965" y2="190" stroke-opacity="0.35"/>
+    <line x1="882.5" y1="230" x2="965" y2="230" stroke-opacity="0.8"/>
+    <line x1="965" y1="70" x2="1047.5" y2="90" stroke-opacity="0.8"/>
+    <line x1="965" y1="70" x2="1047.5" y2="130" stroke-opacity="0.55"/>
+    <line x1="965" y1="70" x2="1047.5" y2="170" stroke-opacity="0.35"/>
+    <line x1="965" y1="70" x2="1047.5" y2="210" stroke-opacity="0.8"/>
+    <line x1="965" y1="110" x2="1047.5" y2="90" stroke-opacity="0.35"/>
+    <line x1="965" y1="110" x2="1047.5" y2="130" stroke-opacity="0.8"/>
+    <line x1="965" y1="110" x2="1047.5" y2="210" stroke-opacity="0.8"/>
+    <line x1="965" y1="150" x2="1047.5" y2="90" stroke-opacity="0.35"/>
+    <line x1="965" y1="150" x2="1047.5" y2="130" stroke-opacity="0.8"/>
+    <line x1="965" y1="150" x2="1047.5" y2="170" stroke-opacity="0.55"/>
+    <line x1="965" y1="150" x2="1047.5" y2="210" stroke-opacity="0.35"/>
+    <line x1="965" y1="190" x2="1047.5" y2="90" stroke-opacity="0.55"/>
+    <line x1="965" y1="190" x2="1047.5" y2="130" stroke-opacity="0.35"/>
+    <line x1="965" y1="190" x2="1047.5" y2="170" stroke-opacity="0.8"/>
+    <line x1="965" y1="190" x2="1047.5" y2="210" stroke-opacity="0.55"/>
+    <line x1="965" y1="230" x2="1047.5" y2="90" stroke-opacity="0.8"/>
+    <line x1="965" y1="230" x2="1047.5" y2="130" stroke-opacity="0.55"/>
+    <line x1="965" y1="230" x2="1047.5" y2="170" stroke-opacity="0.35"/>
+    <line x1="965" y1="230" x2="1047.5" y2="210" stroke-opacity="0.8"/>
+    <line x1="1047.5" y1="90" x2="1130" y2="130" stroke-opacity="0.35"/>
+    <line x1="1047.5" y1="90" x2="1130" y2="170" stroke-opacity="0.8"/>
+    <line x1="1047.5" y1="130" x2="1130" y2="130" stroke-opacity="0.8"/>
+    <line x1="1047.5" y1="130" x2="1130" y2="170" stroke-opacity="0.55"/>
+    <line x1="1047.5" y1="170" x2="1130" y2="130" stroke-opacity="0.55"/>
+    <line x1="1047.5" y1="210" x2="1130" y2="130" stroke-opacity="0.8"/>
+    <line x1="1047.5" y1="210" x2="1130" y2="170" stroke-opacity="0.55"/>
   </g>
-  <!-- stylised cast part -->
-  <g transform="translate(975 150)">
-    <circle r="78" fill="#18222F" stroke="#3A4A5E" stroke-width="3"/>
-    <circle r="56" fill="none" stroke="#2C3A4B" stroke-width="2"/>
-    <circle r="22" fill="#0E1621" stroke="#3A4A5E" stroke-width="3"/>
-    <g fill="#3A4A5E">
-      <circle cx="0" cy="-40" r="6"/><circle cx="34.6" cy="20" r="6"/><circle cx="-34.6" cy="20" r="6"/>
-    </g>
-    <path d="M38 -52 l10 9 -6 7 9 10" fill="none" stroke="#F2A93B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="45" cy="-40" r="20" fill="none" stroke="#F2A93B" stroke-width="2" stroke-dasharray="5 5"/>
+  <g stroke="#F2A93B" stroke-width="2.6" stroke-linecap="round">
+    <line x1="800" y1="110" x2="882.5" y2="150"/>
+    <line x1="882.5" y1="150" x2="965" y2="110"/>
+    <line x1="965" y1="110" x2="1047.5" y2="170"/>
+    <line x1="1047.5" y1="170" x2="1130" y2="170"/>
   </g>
-  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">
-    <rect x="852" y="262" width="96" height="24" rx="4" fill="#F2A93B"/>
-    <text x="900" y="279" text-anchor="middle" fill="#0E1621">REJECT</text>
-    <text x="962" y="279" fill="#AEB9C7" letter-spacing="0.5">defect p = 0.998</text>
+  <circle cx="800" cy="110" r="13" fill="#F2A93B" fill-opacity="0.18"/>
+  <circle cx="800" cy="110" r="7.5" fill="#F2A93B"/>
+  <circle cx="800" cy="150" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="800" cy="190" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="882.5" cy="70" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="882.5" cy="110" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="882.5" cy="150" r="13" fill="#F2A93B" fill-opacity="0.18"/>
+  <circle cx="882.5" cy="150" r="7.5" fill="#F2A93B"/>
+  <circle cx="882.5" cy="190" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="882.5" cy="230" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="965" cy="70" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="965" cy="110" r="13" fill="#F2A93B" fill-opacity="0.18"/>
+  <circle cx="965" cy="110" r="7.5" fill="#F2A93B"/>
+  <circle cx="965" cy="150" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="965" cy="190" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="965" cy="230" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="1047.5" cy="90" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="1047.5" cy="130" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="1047.5" cy="170" r="13" fill="#F2A93B" fill-opacity="0.18"/>
+  <circle cx="1047.5" cy="170" r="7.5" fill="#F2A93B"/>
+  <circle cx="1047.5" cy="210" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="1130" cy="130" r="7" fill="#18222F" stroke="#4A5B70" stroke-width="2"/>
+  <circle cx="1130" cy="170" r="13" fill="#F2A93B" fill-opacity="0.18"/>
+  <circle cx="1130" cy="170" r="7.5" fill="#F2A93B"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6F7E91" letter-spacing="1">
+    <text x="800" y="268" text-anchor="middle">input</text>
+    <text x="965" y="268" text-anchor="middle">hidden layers</text>
+    <text x="1130" y="268" text-anchor="middle">output</text>
   </g>
 </svg>
