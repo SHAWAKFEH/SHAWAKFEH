@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Zaid Shawakfeh, AI and Automation Engineer, Machine Learning Engineer">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1E2A38" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="78%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#F2A93B" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#F2A93B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="#0E1621"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#glow)"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="64" y="128" font-size="58" font-weight="700" fill="#F3F5F8" letter-spacing="-1">Zaid Shawakfeh</text>
+    <text x="66" y="176" font-size="26" font-weight="600" fill="#F2A93B">AI &amp; Automation Engineer</text>
+    <text x="66" y="212" font-size="22" font-weight="400" fill="#AEB9C7">Machine Learning Engineer · Jordan &amp; Germany</text>
+    <text x="66" y="256" font-size="16" font-weight="400" fill="#6F7E91">Python · PyTorch · FastAPI · Docker · CI/CD · Automation</text>
+  </g>
+
+  <!-- viewfinder: the inspection station motif -->
+  <g fill="none" stroke="#F2A93B" stroke-width="4" stroke-linecap="square">
+    <path d="M840 70v-26h26"/><path d="M1110 70v-26h-26"/>
+    <path d="M840 230v26h26"/><path d="M1110 230v26h-26"/>
+  </g>
+  <!-- stylised cast part -->
+  <g transform="translate(975 150)">
+    <circle r="78" fill="#18222F" stroke="#3A4A5E" stroke-width="3"/>
+    <circle r="56" fill="none" stroke="#2C3A4B" stroke-width="2"/>
+    <circle r="22" fill="#0E1621" stroke="#3A4A5E" stroke-width="3"/>
+    <g fill="#3A4A5E">
+      <circle cx="0" cy="-40" r="6"/><circle cx="34.6" cy="20" r="6"/><circle cx="-34.6" cy="20" r="6"/>
+    </g>
+    <path d="M38 -52 l10 9 -6 7 9 10" fill="none" stroke="#F2A93B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="45" cy="-40" r="20" fill="none" stroke="#F2A93B" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">
+    <rect x="852" y="262" width="96" height="24" rx="4" fill="#F2A93B"/>
+    <text x="900" y="279" text-anchor="middle" fill="#0E1621">REJECT</text>
+    <text x="962" y="279" fill="#AEB9C7" letter-spacing="0.5">defect p = 0.998</text>
+  </g>
+</svg>
