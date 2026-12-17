@@ -10,23 +10,23 @@ My data-science experience at **Robert Bosch GmbH** (defect detection and predic
 
 ## ⭐ Featured project: Defect Inspector
 
-**Automated visual inspection for cast metal parts.** Upload a photo and the model gives a Pass or Reject verdict in seconds.
+**Automated visual inspection for cast metal parts.** Upload a photo and get **Pass**, **Review** or **Reject**, with a heatmap showing where the model sees the defect.
 
-- Frozen **ResNet-18** (PyTorch) features + logistic regression, trained on 1,300 product photos with a leakage-safe stratified split
-- Decision threshold tuned for safety: **caught 100% of defective parts** on the held-out test set (117/117), 94.4% accuracy
-- **FastAPI** service with a custom web interface, **29 pytest tests**, **Docker** image, **GitHub Actions** CI
-- **Live on the web**, deployed from the GitHub repo
+- **ResNet-18 fine-tuned in PyTorch**: caught **117/117 defective parts with 0/78 false alarms** on the held-out test set (the earlier frozen-feature baseline had 11 false alarms)
+- **Review band** routes borderline parts to a person; **Grad-CAM** heatmaps explain each Reject
+- **MLflow** experiment tracking and **Model Registry**; model weights versioned as GitHub Releases with checksum-verified Docker builds
+- **FastAPI** service + web interface, live **monitoring** endpoint, **51 pytest tests**, **Docker**, **GitHub Actions** CI, deployed live
 
 🚀 **[Live demo](https://defect-inspector.onrender.com)** · 🔗 [Repository](https://github.com/SHAWAKFEH/defect-inspector)
 
-`PyTorch` `scikit-learn` `FastAPI` `Docker` `GitHub Actions` `pytest`
+`PyTorch` `MLflow` `Grad-CAM` `FastAPI` `Docker` `GitHub Actions` `pytest`
 
 ---
 
 ## 🧰 Tech stack
 
 **AI & ML:** Python · PyTorch · torchvision · scikit-learn · Pandas · NumPy · TF-IDF · Apache Spark · Databricks  
-**MLOps & deployment:** FastAPI · Docker · GitHub Actions (CI/CD) · pytest · Render · Linux · Git  
+**MLOps & deployment:** FastAPI · Docker · GitHub Actions (CI/CD) · MLflow · pytest · Render · Linux · Git  
 **Automation & backend:** Python automation · Flask · REST APIs · Node.js · SQL  
 **Frontend:** React · TypeScript · HTML/CSS/JavaScript
 
